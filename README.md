@@ -8,7 +8,8 @@
 <!-- </picture> -->
 <br/>
 <br/>
-[![42 badge](https://flexinette.com/b/HIYDuzx2zloZth)](https://flexinette.com)</div>
+    <img src="https://flexinette.com/b/HIYDuzx2zloZth" alt="42 badge" width="400">
+
 <br/>
 <!-- <p align="left"> -->
 <!-- </p> -->
