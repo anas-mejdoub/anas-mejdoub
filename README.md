@@ -8,8 +8,7 @@
 <!-- </picture> -->
 <br/>
 <br/>
-<a align="center"  href="https://github.com/anas-mejdoub"><img lign="center" src="https://badge.mediaplus.ma/greenbinary/amejdoub" alt="amejdoub's 42 stats" /></a>
-</div>
+[![42 badge](https://flexinette.com/b/HIYDuzx2zloZth)](https://flexinette.com)</div>
 <br/>
 <!-- <p align="left"> -->
 <!-- </p> -->
